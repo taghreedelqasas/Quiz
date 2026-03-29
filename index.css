@@ -1,0 +1,22 @@
+body,.finish{
+    background-color: #6D60B7 !important ;
+    
+}
+.nextBtn:hover,.prvBtn:hover{
+      background-color: rgb(74, 128, 227)  !important;
+}
+.nextBtn,.prvBtn{
+    /* background-color: rgb(63, 59, 72)  !important ; */
+    box-shadow: inset  0  10px 20px  rgba(100, 98, 101, 0.5) !important;
+    font-size: 18px;
+}   
+.finish:hover{
+    background-color: rgb(63, 59, 72)  !important ;
+    box-shadow: inset  0  10px 20px  rgba(183, 0, 255, 0.5) !important;
+
+   }
+   .result-list{
+      background-color: #e6f9f0  !important ;
+       
+
+   }
